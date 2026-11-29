@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# sigmaos-playnite — SigmaOS Playnite game library launcher.
+#
+# Launches the best available Playnite game library binary for the session, forwarding
+# all arguments. Override the candidate list via SIGMAOS_PLAYNITE_APPS
+# (colon-separated binary names).
+set -euo pipefail
+
+usage() {
+    cat <<'USAGE'
+sigmaos-playnite — SigmaOS Playnite game library launcher
+
+Usage: sigmaos-playnite [app-args...]
+
+Candidates (first available wins): playnite:playnite-full
+Set SIGMAOS_PLAYNITE_APPS="app1:app2" to override.
+USAGE
+}
+
+if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
+    usage
+    exit 0
+fi
+
+IFS=':' read -ra apps <<< "${SIGMAOS_PLAYNITE_APPS:-playnite:playnite-full}"
+for app in "${apps[@]}"; do
+    if command -v "$app" >/dev/null 2>&1; then
+        exec "$app" "$@"
+    fi
+done
+
+echo "[sigmaos-playnite] no Playnite game library binary found; install one of:" >&2
+printf '  - %s\n' "${apps[@]}" >&2
+exit 1
