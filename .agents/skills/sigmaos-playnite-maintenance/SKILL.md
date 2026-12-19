@@ -1,6 +1,6 @@
 ---
 name: sigmaos-playnite-maintenance
-description: Maintain SigmaOS-playnite (sigmaos): Playnite game library launcher.
+description: "Maintain SigmaOS-playnite (sigmaos): Playnite game library launcher."
 ---
 
 # SigmaOS-playnite Maintenance & Parity Skill
