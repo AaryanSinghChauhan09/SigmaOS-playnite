@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `playnite_launcher`
 
+## CLI
+
+```
+sigmaos-playnite — SigmaOS Playnite game library launcher
+
+Usage: sigmaos-playnite [app-args...]
+
+Candidates (first available wins): playnite:playnite-full
+Set SIGMAOS_PLAYNITE_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
