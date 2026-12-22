@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  playnite_launcher
+- Provides:  `playnite_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
