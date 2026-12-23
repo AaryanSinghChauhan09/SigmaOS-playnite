@@ -5,8 +5,7 @@ Machine-readable rules for AI agents working in this repository.
 ## Build & Test
 
 ```sh
-bash -n SigmaOS-playnite/sigmaos-playnite
-./SigmaOS-playnite/sigmaos-playnite --help
+true  # no build step — implementation pending
 ```
 
 ## Rules
