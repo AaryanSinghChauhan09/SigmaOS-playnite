@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-playnite (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-playnite (sigmaos, Shell).
 ---
 
 # SigmaOS-playnite — Debian & Linux Mint Parity Skill
